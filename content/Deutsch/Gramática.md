@@ -122,3 +122,42 @@ Se usa para dirigirse haca:
   - ir hasta...
 - an : en
   - respecto a un punto de referencia
+
+# Comparativos y superlativos
+
+## Iguales  so - wie
+
+- Mein Haus ist **so** groß **wie** dein Haus.
+- Schildkröten **sind nicht so** langsam **wie** Schnecken.
+
+Para hacer énfasis:
+- Mein Haus ist **genau** so groß **wie** dein Haus.
+
+## Comparativo  +er
+Sólo se puede comparar diciendo que es más que algo.
+Se agrega **-er** al adjetivo
+- Mein Haus ist größ**er** **als** dein Haus
+
+Hay irregulares
+- algunos cmbian a umlaut
+- algunos cambian la consonante
+
+## Superlativo +sten, am
+Se agrega **+sten**
+Hay irregulares
+- Schnecken sind **am** langsamsten.
+
+### von
+para decir respecto a qué se está tomando.
+
+# ADverbios de frecuencia:
+- oft : casi siempre
+- manchmal : a veces
+- selten : casi nunca
+- nie : nunca
+
+# Tekamologo
+Sujeto - Verbo - Dativo - Tekamologo - Acusativo
+
+- Si el sujeto no está en la primera posición va después del verbo.
+- Si el acusativo está como pronombre va justo después del verbo, a menos que ahí esté el sujeto.
